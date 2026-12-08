@@ -1,0 +1,8 @@
+# Wajib untuk UI web
+streamlit>=1.30
+
+# Opsional: hanya untuk ringkasan abstractive (model Hugging Face)
+# Hapus tanda # di bawah jika ingin memakainya
+# transformers>=4.40
+# torch
+# sentencepiece
